@@ -22,11 +22,17 @@
 - 이 저장소의 `data/delivery_jl.csv` 에 포함되어 있음
 
 ## 3. 실행 방법 (Google Colab 기준)
-1. [Google Colab](https://colab.research.google.com) 에 접속한다.
-2. **파일 → 노트북 열기 → GitHub 탭**에서 이 저장소 주소를 입력하고 `LaDe_delivery_time.ipynb` 를 선택한다.
-3. Colab 상단 메뉴에서 **런타임 → 모두 실행**을 누른다.
-4. 데이터는 따로 업로드할 필요 없다. 노트북 첫 부분에서 이 저장소의 `data/delivery_jl.csv` 를 자동으로 다운로드한다.
-5. 전체 실행 시간은 약 10분이다. (그리드서치 부분이 약 5분 소요)
+1. [Google Colab](https://colab.research.google.com) 에 접속해 구글 계정으로 로그인한다.
+2. **파일 → 노트북 열기 → GitHub 탭**을 누른다.
+3. 검색창에 아래 주소를 **`https://` 까지 포함해서** 그대로 붙여 넣고 돋보기를 누른다.
+   ```
+   https://github.com/minjoo429/lade-delivery-time
+   ```
+4. 목록에 나온 `LaDe_delivery_time.ipynb` 를 클릭해 연다.
+5. "이 노트북은 Google에서 작성하지 않았습니다" 경고가 뜨면 **무시하고 계속하기**를 누른다. (GitHub에서 연 노트북에 항상 뜨는 기본 경고)
+6. 상단 메뉴에서 **런타임 → 모두 실행**을 누른다.
+7. 데이터는 따로 업로드할 필요 없다. 노트북 첫 부분에서 이 저장소의 `data/delivery_jl.csv` 를 자동으로 다운로드한다.
+8. 전체 실행 시간은 약 10~15분이다. (그리드서치 부분이 가장 오래 걸림)
 
 > pandas, numpy, matplotlib, scikit-learn, xgboost 는 Colab에 기본 설치되어 있고, catboost 는 노트북 안에서 `!pip install catboost` 로 자동 설치된다.
 
